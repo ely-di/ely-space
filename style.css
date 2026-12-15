@@ -5,10 +5,10 @@
 :root {
   --background: #121217;   /* page color (charcoal) */
   --card: #1c1c25;         /* box color */
-  --accent: #a855f7;       /* main purple */
-  --accent-soft: #c4a1ff;  /* light purple */
-  --text: #ececf1;         /* main text */
-  --muted: #a1a1b3;        /* softer text */
+  --accent: #A9141F;       /* main purple */
+  --accent-soft: #EA525D;  /* light purple */
+  --text: #B6071C;         /* main text */
+  --muted: #F7647A;        /* softer text */
 }
 
 /* Basic reset for every element */
