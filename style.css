@@ -172,7 +172,7 @@ body {
        Last number = darkness: 0 is clear, 1 is solid */
     linear-gradient(rgba(18, 18, 23, 0.45), rgba(18, 18, 23, 0.45)),
     /* your photo: change the file name here */
-    url("background.png")
+    url("background.jpg")
     center / cover      /* centered, fills the whole screen */
     no-repeat           /* don't tile it */
     fixed;              /* stays still while you scroll */
