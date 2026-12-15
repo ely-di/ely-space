@@ -31,6 +31,24 @@ const projects = [
     summary: "Java: methods that call themselves.",
     details: "Countdown, sum, product and Fibonacci examples.",
     link: "projects/JusRecursion.java"
+  },
+  {
+    name: "Midterm Task 1",
+    summary: "Documentation for the 2D Array task.",
+    details: "Explanation of the code.",
+    link: "document/Task_1_2D_Array_Documentation.pdf"
+  },
+  {
+    name: "Midterm Task 2",
+    summary: "Documentation for the 3D Array task.",
+    details: "Explanation of the code.",
+    link: "document/Task_2_3D_Array_Documentation.pdf"
+  },
+  {
+    name: "Midterm Task 3",
+    summary: "Documentation for the Methods task.",
+    details: "Explanation of the code ",
+    link: "document/Task_3_Methods_Documentation.pdf"
   }
 ];
 
