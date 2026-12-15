@@ -3,12 +3,12 @@
 
 /* ===== COLORS: change these to recolor the whole site ===== */
 :root {
-  --background: #FFEBB3;   /* page color (charcoal) */
+  --background: #751A2B;   /* page color (charcoal) */
   --card: #1c1c25;         /* box color */
-  --accent: #A9141F;       /* main purple */
-  --accent-soft: #EA525D;  /* light purple */
-  --text: #B6071C;         /* main text */
-  --muted: #F7647A;        /* softer text */
+  --accent: #7883B0;       /* main purple */
+  --accent-soft: #A9C4EF;  /* light purple */
+  --text: #3171D9;         /* main text */
+  --muted: #CDDEF4;        /* softer text */
 }
 
 /* Basic reset for every element */
